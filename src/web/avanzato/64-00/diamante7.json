@@ -1,0 +1,24 @@
+{
+  "position": [
+    "--------",
+    "--------",
+    "----#---",
+    "---O##--",
+    "---O#-#-",
+    "---O##--",
+    "----#---",
+    "--------"
+  ],
+  "played": "E7",
+  "turn": "white",
+  "moves": [
+    {
+      "move": "F5",
+      "comment": "Probabilmente il bianco è convinto di giocare una buona mossa, visto che è <i>ideale</i>."
+    },
+    {
+      "move": "C5",
+      "comment": "Il nero vince 64 a 0."
+    }
+  ]
+}

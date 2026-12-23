@@ -1,0 +1,25 @@
+{
+  "position": [
+    "--------",
+    "--------",
+    "--OOOO--",
+    "--O#O---",
+    "--OOO#--",
+    "--OO#---",
+    "--OO----",
+    "--------"
+  ],
+  "played": "C7",
+  "turn": "black",
+  "comment": "Gioca la mossa del nero che lo fa perdere 64 a 0.",
+  "moves": [
+    {
+      "move": "F4",
+      "comment": "Esatto. Ora tocca al bianco e..."
+    },
+    {
+      "move": "G4",
+      "comment": "Il bianco vince 64 a 0."
+    }
+  ]
+}

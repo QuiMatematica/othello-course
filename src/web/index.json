@@ -654,6 +654,32 @@
           ]
         },
         {
+          "href": "64-00/",
+          "title": "Vincere 64 a 0",
+          "pages": [
+            {
+              "href": "64-00.php",
+              "title": "Vincere 64 a 0"
+            },
+            {
+              "href": "nero.php",
+              "title": "Vincere 64 a 0 con il nero"
+            },
+            {
+              "href": "bianco.php",
+              "title": "Vincere 64 a 0 con il bianco"
+            },
+            {
+              "href": "non-perdere.php",
+              "title": "Non perdere 64 a 0"
+            },
+            {
+              "href": "altri.php",
+              "title": "Altri 64 a 0 o quasi"
+            }
+          ]
+        },
+        {
           "href": "approfondimenti/",
           "title": "Gli approfondimenti di Carlo Affatigato",
           "pages": [

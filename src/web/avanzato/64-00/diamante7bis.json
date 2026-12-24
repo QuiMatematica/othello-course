@@ -1,0 +1,25 @@
+{
+  "position": [
+    "--------",
+    "--------",
+    "----#---",
+    "---O##--",
+    "----#O#-",
+    "---O##--",
+    "----#---",
+    "--------"
+  ],
+  "played": "E7",
+  "turn": "white",
+  "comment": "Qual è la mossa del bianco che consente al nero di vincere 64 a 0?",
+  "moves": [
+    {
+      "move": "D5",
+      "comment": "Corretto. &Egrave; una mossa ideale, ma..."
+    },
+    {
+      "move": "C5",
+      "comment": "Il nero vince 64 a 0."
+    }
+  ]
+}

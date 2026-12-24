@@ -27,5 +27,8 @@
     {
       "move": "C5"
     }
-  ]
+  ],
+  "controls": {
+    "comment": false
+  }
 }

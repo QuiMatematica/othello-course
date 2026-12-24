@@ -1,0 +1,38 @@
+{
+  "position": [
+    "--------",
+    "----O---",
+    "---OO---",
+    "--O#OO--",
+    "--O#O#--",
+    "--OOO---",
+    "--O-O---",
+    "--------"
+  ],
+  "played": "C7",
+  "turn": "black",
+  "match": {
+    "black": {
+      "name": "dreffuz",
+      "flag": "it"
+    },
+    "white": {
+      "name": "jtkiii"
+    },
+    "tournament": "eOthello"
+  },
+  "controls": {
+    "match": true
+  },
+  "comment": "Questa posizione è capitata su eOthello a Carlo Landini (nickname dreffuz). Gioca la mossa che lo fa perdere 64 a 0.",
+  "moves": [
+    {
+      "move": "F3",
+      "comment": "Corretto. Questa sembra una mossa tranquilla, eppure permette al bianco di voltare tutte le pedine."
+    },
+    {
+      "move": "G4",
+      "comment": "Infatti dopo questa risposta, ogni mossa del nero permette al bianco di vincere 64 a 0."
+    }
+  ]
+}

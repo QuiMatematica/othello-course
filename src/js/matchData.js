@@ -28,6 +28,7 @@ export default class MatchData {
             img = '<img src="https://flagcdn.com/24x18/' + json.match.black.flag + '.png"> ';
         }
         this.scoreElements.black.innerHTML = img + json.match.black.name;
+        img = '';
         if (json.match.white.flag != null) {
             img = '<img src="https://flagcdn.com/24x18/' + json.match.white.flag + '.png"> ';
         }

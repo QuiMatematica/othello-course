@@ -1,0 +1,51 @@
+{
+  "moves": [
+    {
+      "move": "C4",
+      "comment": ""
+    },
+    {
+      "move": "C5",
+      "comment": ""
+    },
+    {
+      "move": "F6",
+      "comment": ""
+    },
+    {
+      "move": "D3",
+      "comment": ""
+    },
+    {
+      "move": "C2",
+      "comment": ""
+    },
+    {
+      "move": "B3",
+      "comment": ""
+    },
+    {
+      "move": "B5",
+      "comment": ""
+    },
+    {
+      "move": "D1",
+      "comment": ""
+    },
+    {
+      "move": "B1",
+      "comment": ""
+    },
+    {
+      "move": "B4",
+      "comment": ""
+    },
+    {
+      "move": "A4",
+      "comment": ""
+    }
+  ],
+  "controls": {
+    "comment": false
+  }
+}

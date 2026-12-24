@@ -1,0 +1,34 @@
+{
+  "moves": [
+    {
+      "move": "C4"
+    },
+    {
+      "move": "C3"
+    },
+    {
+      "move": "C2"
+    },
+    {
+      "move": "B4"
+    },
+    {
+      "move": "A5"
+    },
+    {
+      "move": "F4"
+    },
+    {
+      "move": "G4"
+    },
+    {
+      "move": "C5"
+    },
+    {
+      "move": "D6"
+    }
+  ],
+  "controls": {
+    "comment": false
+  }
+}

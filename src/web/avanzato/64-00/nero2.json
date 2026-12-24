@@ -27,5 +27,8 @@
     {
       "move": "G4"
     }
-  ]
+  ],
+  "controls": {
+    "comment": false
+  }
 }

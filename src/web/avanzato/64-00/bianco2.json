@@ -30,5 +30,8 @@
     {
       "move": "D2"
     }
-  ]
+  ],
+  "controls": {
+    "comment": false
+  }
 }

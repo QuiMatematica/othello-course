@@ -1,0 +1,37 @@
+{
+  "controls": {
+    "comment": false
+  },
+  "moves": [
+    {
+      "move": "C4"
+    },
+    {
+      "move": "E3"
+    },
+    {
+      "move": "F6"
+    },
+    {
+      "move": "C6"
+    },
+    {
+      "move": "D6"
+    },
+    {
+      "move": "C5"
+    },
+    {
+      "move": "E2",
+      "comment": "Il nero tende la trappola. Dove deve giocare il bianco per perdere 64 a 0?"
+    },
+    {
+      "move": "E6",
+      "comment": "Ecco l'errore."
+    },
+    {
+      "move": "B6",
+      "comment": "Il nero vince 64 a 0."
+    }
+  ]
+}

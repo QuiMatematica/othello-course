@@ -27,5 +27,8 @@
     {
       "move": "A4"
     }
-  ]
+  ],
+  "controls": {
+    "comment": false
+  }
 }

@@ -662,14 +662,6 @@
               "title": "Vincere 64 a 0"
             },
             {
-              "href": "nero.php",
-              "title": "Vincere 64 a 0 con il nero"
-            },
-            {
-              "href": "bianco.php",
-              "title": "Vincere 64 a 0 con il bianco"
-            },
-            {
               "href": "non-perdere.php",
               "title": "Non perdere 64 a 0"
             },
